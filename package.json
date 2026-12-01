@@ -37,7 +37,7 @@
     "@typescript-eslint/eslint-plugin": "^8.60.1",
     "@typescript-eslint/parser": "^8.72.1",
     "eslint": "^9.39.2",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-svelte": "^3.23.1",
     "fast-xml-parser": "^5.5.9",
     "fs": "0.0.1-security",
